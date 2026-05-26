@@ -61,6 +61,36 @@ This skill is grounded in:
 5. CESM Quickstart: https://escomp.github.io/CESM/release-cesm2/
 6. CAM Coding Standards and CAM Debugging Techniques wiki pages
 
+## Acknowledgments
+
+**Gold-standard references for CAM** (use these to cross-check anything in this skill):
+- CAM7.0 / CAM6.3 / CAM6 User's Guides: https://ncar.github.io/CAM/doc/build/html/
+- ESCOMP/CAM repository and wiki: https://github.com/ESCOMP/CAM and https://github.com/ESCOMP/CAM/wiki
+- CESM2 description paper: Danabasoglu et al. 2020, JAMES, doi:10.1029/2019MS001916
+- CAM namelist reference: https://docs.cesm.ucar.edu/models/cesm2/settings/current/cam_nml.html
+
+This skill exists only because of the work of other people, and any value it
+has is borrowed from theirs.
+
+- The **NSF NCAR Atmosphere Model Working Group (AMWG)** and the **CESM
+  Atmospheric Modeling team** maintain CAM, write the user's guides at
+  https://ncar.github.io/CAM/doc/build/html/, and curate the
+  [ESCOMP/CAM wiki](https://github.com/ESCOMP/CAM/wiki). Every procedural
+  detail in this skill traces back to documents and code they wrote.
+- **Danabasoglu et al. (2020)** for the CESM2 description paper
+  (doi:10.1029/2019MS001916), which anchors much of the physics framing here.
+- The **ESCOMP/CAM** community for the cam_development workflow, the
+  Externals_CAM.cfg pattern, and the public ChangeLog discipline that this
+  skill teaches users to follow.
+- **Zesen Huang** for [laps-skill](https://github.com/huangzesen/laps-skill),
+  whose progressive-disclosure layout this repo borrows.
+- Sibling skills `noahmp-skill`, `ctsm-skill`, and the xhelio family for
+  cross-pollinating structure, naming, and "what belongs in `reference/`"
+  decisions.
+
+Any errors, oversimplifications, or out-of-date claims in this skill are the
+skill author's responsibility, not the upstream community's.
+
 ## Install
 
 Same layout as [laps-skill](https://github.com/huangzesen/laps-skill) and the
